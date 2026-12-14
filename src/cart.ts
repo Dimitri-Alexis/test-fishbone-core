@@ -6,6 +6,7 @@ export interface Line {
   quantity: number;
 }
 
+/** An empty cart costs nothing. */
 export function total(lines: Line[]): Cents {
   return lines.reduce((sum, line) => sum + line.price * line.quantity, 0);
 }
